@@ -45,6 +45,7 @@ public class RfqCounter implements Runnable
     @CommandLine.Option(names = "countered-by", description = "Quoted by user id. Defaults to USER_ID env var.")
     private Integer userId = tryGetUserId();
 
+    @Override
     public void run()
     {
         counterRfqCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

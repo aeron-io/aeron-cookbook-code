@@ -43,6 +43,7 @@ public class RfqCancel implements Runnable
     @CommandLine.Option(names = "canceled-by", description = "Canceled by user id. Default is USER_ID env var.")
     private Integer canceledBy = tryGetUserId();
 
+    @Override
     public void run()
     {
         cancelRfqCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

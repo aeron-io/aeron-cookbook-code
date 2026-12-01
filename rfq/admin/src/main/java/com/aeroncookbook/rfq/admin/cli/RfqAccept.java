@@ -42,6 +42,7 @@ public class RfqAccept implements Runnable
     @CommandLine.Option(names = "accepted-by", description = "Accepted by user id. Defaults to USER_ID env var.")
     private Integer userId = tryGetUserId();
 
+    @Override
     public void run()
     {
         acceptRfqCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

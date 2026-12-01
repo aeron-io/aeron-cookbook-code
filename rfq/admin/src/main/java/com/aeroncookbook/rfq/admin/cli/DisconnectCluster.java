@@ -38,6 +38,7 @@ public class DisconnectCluster implements Runnable
     /**
      * sends a disconnect cluster via the comms channel
      */
+    @Override
     public void run()
     {
         disconnectClusterEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);
