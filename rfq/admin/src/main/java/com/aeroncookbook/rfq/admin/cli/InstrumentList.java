@@ -39,6 +39,7 @@ public class InstrumentList implements Runnable
     private final MessageHeaderEncoder messageHeaderEncoder = new MessageHeaderEncoder();
     private final ListInstrumentsCommandEncoder listInstrumentsCommandEncoder = new ListInstrumentsCommandEncoder();
 
+    @Override
     public void run()
     {
         listInstrumentsCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

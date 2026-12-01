@@ -51,6 +51,7 @@ public class ConnectCluster implements Runnable
     /**
      * sends a connect cluster via the comms channel
      */
+    @Override
     public void run()
     {
         connectClusterEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

@@ -87,16 +87,19 @@ public class RsmClusterBackup
 
     private static final class PrintingClusterBackupEventsListener implements ClusterBackupEventsListener
     {
+        @Override
         public void onBackupQuery()
         {
             System.out.println("onBackupQuery");
         }
 
+        @Override
         public void onPossibleFailure(final Exception ex)
         {
             System.out.println("onPossibleFailure(" + ex.getMessage() + ")");
         }
 
+        @Override
         public void onBackupResponse(
             final ClusterMember[] clusterMembers,
             final ClusterMember logSourceMember,
@@ -109,6 +112,7 @@ public class RsmClusterBackup
                 "\n\t" + snapshotsToRetrieve + ")");
         }
 
+        @Override
         public void onUpdatedRecordingLog(
             final RecordingLog recordingLog,
             final List<RecordingLog.Snapshot> snapshotsRetrieved)
@@ -119,6 +123,7 @@ public class RsmClusterBackup
                 "\n\t" + snapshotsRetrieved + ")");
         }
 
+        @Override
         public void onLiveLogProgress(
             final long recordingId,
             final long recordingPosCounterId,

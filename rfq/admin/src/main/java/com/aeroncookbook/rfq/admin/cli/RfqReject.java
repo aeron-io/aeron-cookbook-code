@@ -42,6 +42,7 @@ public class RfqReject implements Runnable
     @CommandLine.Option(names = "rejected-by", description = "Rejected by user id. Defaults to USER_ID env var.")
     private Integer userId = tryGetUserId();
 
+    @Override
     public void run()
     {
         acceptRfqCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

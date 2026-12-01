@@ -49,6 +49,7 @@ public class InstrumentAdd implements Runnable
     private final MessageHeaderEncoder messageHeaderEncoder = new MessageHeaderEncoder();
     private final AddInstrumentEncoder addInstrumentEncoder = new AddInstrumentEncoder();
 
+    @Override
     public void run()
     {
         addInstrumentEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);

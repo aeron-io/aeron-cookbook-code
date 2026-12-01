@@ -40,6 +40,7 @@ public class InstrumentEnable implements Runnable
     private final MessageHeaderEncoder messageHeaderEncoder = new MessageHeaderEncoder();
     private final SetInstrumentEnabledFlagEncoder setInstrumentEnabled = new SetInstrumentEnabledFlagEncoder();
 
+    @Override
     public void run()
     {
         setInstrumentEnabled.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);
