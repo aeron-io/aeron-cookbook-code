@@ -45,6 +45,7 @@ public class RfqQuote implements Runnable
     @CommandLine.Option(names = "quoted-by", description = "Quoted by user id. Defaults to USER_ID env var.")
     private Integer userId = tryGetUserId();
 
+    @Override
     public void run()
     {
         quoteRfqCommandEncoder.wrapAndApplyHeader(buffer, 0, messageHeaderEncoder);
