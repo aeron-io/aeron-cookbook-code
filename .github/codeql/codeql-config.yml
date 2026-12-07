@@ -1,0 +1,4 @@
+name: "Aeron Cookbook CodeQL Scanning"
+
+queries:
+  - uses: security-and-quality
