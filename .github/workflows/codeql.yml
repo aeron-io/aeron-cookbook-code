@@ -16,7 +16,6 @@ concurrency:
 
 env:
   JAVA_VERSION: '21'
-  CODEQL_ACTION_DIFF_INFORMED_QUERIES: 'false'
 
 jobs:
   analyze:
